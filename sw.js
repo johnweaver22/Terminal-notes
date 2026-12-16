@@ -1,5 +1,5 @@
 'use strict';
-const CACHE='terminal-notes-offline-v7';
+const CACHE='terminal-notes-offline-v8';
 const SHELL=['./index.html','./manifest.webmanifest?v=2','./icon.svg','./icon-192.png','./icon-512.png?v=2'];
 const urls=SHELL.map(path=>new URL(path,self.location).href);
 async function valid(response,url){
